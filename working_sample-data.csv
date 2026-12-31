@@ -1,0 +1,17 @@
+sample_id,timestamp,sensor,value,threshold,status
+US-001,2026-12-30T10:42:00Z,ultrasonic,25cm,30cm,Near
+PR-011,2026-12-30T01:54:00Z,Proximity,15cm,10cm,Object Not Detected
+US-002,2026-12-30T10:42:27Z,ultrasonic,15cm,30cm,Near
+MOI-001,2026-12-30T02:10:00Z,Moisture,25%,75%,Dry
+US-003,2026-12-30T10:42:50Z,ultrasonic,45cm,30cm,Safe
+US-004,2026-12-30T10:42:57Z,ultrasonic,-10,30cm,invalid
+PR-022,2026-12-30T01:54:09Z,Proximity,8cm,10cm,Object Detected
+US-005,2026-12-30T10:43:00Z,ultrasonic,Blank,30cm,Missing
+PR-033,2026-12-30T01:55:00Z,proximity,5cm,10cm,Object Detected
+MOI-002,2026-12-30T02:10:10Z,Moisture,45%,75%,Medium Wet
+MOI-003,2026-12-30T02:10:30Z,Moisture,80%,75%,Wet
+MOI-004,2026-12-30T02:10:56Z,Moisture,15%,75%,Dry
+LDR-001,2026-01-01T2:20:03Z,LDR,100lx,700lx,DARK
+LDR-002,2026-01-01T21:00:00Z,LDR,409lx,700lx,Medium Dark
+LDR-003,2026-01-01T22:00:00Z,LDR,550lx,700lx,Medium Bright
+LDR-004,2026-01-01T23:00:00Z,LDR,705lx,700lx,BRIGHT

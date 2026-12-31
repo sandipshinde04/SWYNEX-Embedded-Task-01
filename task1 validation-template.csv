@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+US-001,Ultrasonic normal test (25 cm),NEAR,NEAR,Pass,US-001_Ultrasonic_Normal.png
+US-004,Invalid Input,NEAR,Invalid,Fail,US-004_Ultrasonic_Invalid.png
+US-003,Safe Test,NEAR,Safe,Pass,US-003_Ultrasonic_Safe.png
+PR-011,Object Not Detected,Before 10cm,Not Detcted,Fail,PR-011_Object_Not Detected.png
+PR-033,Object Detected,Before 10cm,Detected,Pass,PR-033_Object_Not Detected.png
+MOI-001,Output Correct for Dry,Before 50%,Dry,Pass,MOI-001_Output Correct for Dry
+MOI-003,Output Correct for Wet,After 75%,Wet,Pass,MOI-001_Output Correct for Wet
